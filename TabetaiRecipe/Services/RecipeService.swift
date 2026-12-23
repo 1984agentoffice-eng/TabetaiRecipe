@@ -62,19 +62,24 @@ struct RemoteRecipeService: RecipeService {
 }
 
 private struct UnconfiguredRecipeService: RecipeService {
+    func makeRecipe(_ request: RecipeRequest) async throws -> Recipe { throw RecipeError.notConfigured }
+}
+
+#if DEBUG
+/// 画面の確認と自動テスト用。AIを呼ばずに見本を返す。
+private struct SampleRecipeService: RecipeService {
     func makeRecipe(_ request: RecipeRequest) async throws -> Recipe {
-        #if DEBUG
-        // サーバー設定前でも、開発中は見本で画面を確認できるようにする。
         try await Task.sleep(for: .seconds(1))
         return Recipe(content: Recipe.sample.content)
-        #else
-        throw RecipeError.notConfigured
-        #endif
     }
 }
+#endif
 
 enum RecipeServiceFactory {
     static func make() -> any RecipeService {
+        #if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("--sample-recipe") { return SampleRecipeService() }
+        #endif
         guard let url = AppConfig.recipeAPI, url.scheme == "https" else { return UnconfiguredRecipeService() }
         return RemoteRecipeService(endpoint: url)
     }

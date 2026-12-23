@@ -1,6 +1,6 @@
 import XCTest
 
-/// サーバー未設定のデバッグ版（見本レシピ）で、主な操作を通しで確認する。
+/// 見本レシピを使い、AIを呼ばずに、主な操作を通しで確認する。
 final class MainFlowUITests: XCTestCase {
     private let app = XCUIApplication()
 
@@ -17,6 +17,7 @@ final class MainFlowUITests: XCTestCase {
 
     @MainActor
     func testCreateCookAndSave() {
+        app.launchArguments = ["--sample-recipe"]
         app.launch()
         let create = app.buttons["レシピを作る"]
         XCTAssertTrue(create.waitForExistence(timeout: 20))

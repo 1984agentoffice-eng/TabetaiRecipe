@@ -79,6 +79,10 @@ export async function handle(req: Request, client: string, deps: Deps): Promise<
     避けたい食材: text(q.avoid, 120) || "なし",
   };
 
+  if (!deps.apiKey) {
+    console.error("RECIPE_ANTHROPIC_API_KEY is not set");
+    return reply(503, { code: "not_configured" });
+  }
   try {
     if (!(await deps.consume(client))) return reply(429, { code: "limited" });
     const res = await deps.fetch("https://api.anthropic.com/v1/messages", {
