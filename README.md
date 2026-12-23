@@ -6,7 +6,7 @@ SwiftUI・iOS 17以降・iPhone専用。Xcode 26以降で `TabetaiRecipe.xcodepr
 - `TabetaiRecipeTests/` 単体テスト、`TabetaiRecipeUITests/` 画面の操作テスト
 - `.github/workflows/ios.yml` GitHubのMacでビルドとテスト
 - `supabase/` Claude APIを呼ぶサーバーと、1日の利用回数の制限
-- `docs/` ストア掲載文、審査の確認項目、プライバシーポリシーのひな形
+- `docs/` ストア掲載文、審査の確認項目、公開用のサポートページとプライバシーポリシー
 
 サーバー未設定のデバッグ版は、見本のレシピを返す。リリース版ではエラーを表示する。
 
@@ -31,6 +31,7 @@ Claude Consoleでも、月の利用上限を必ず設定する。
 
 ## 公開前に変える値
 
-1. Bundle ID: `com.example.tabetairecipe`
+1. Bundle ID: `com.agentoffice1984.tabetairecipe`（登録前なら変更できる）
 2. Signing & CapabilitiesのTeam
-3. `AppConfig.swift` の3つのURL
+3. `AppConfig.swift` の `recipeAPI`
+4. `docs/legal/` の2ページを、公開リポジトリ `tabetairecipe-legal` のGitHub Pagesで公開
