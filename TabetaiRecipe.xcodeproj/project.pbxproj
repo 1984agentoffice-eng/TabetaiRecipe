@@ -1,0 +1,425 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		CF7EF813AEA18405A5707894 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595;
+			proxyType = 1;
+			remoteGlobalIDString = CBEFA47628E091642A8E7343;
+			remoteInfo = TabetaiRecipe;
+		};
+		5CD1C78E3F1591D1451534EE = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595;
+			proxyType = 1;
+			remoteGlobalIDString = CBEFA47628E091642A8E7343;
+			remoteInfo = TabetaiRecipe;
+		};
+		84846C24EF590306DAD8CE6D = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = TabetaiRecipe.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		65067437CAC1DE47B2616C1A = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = TabetaiRecipeTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		DAAF07F2C213A5334477B249 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TabetaiRecipe;
+			sourceTree = "<group>";
+		};
+		0600C3F4B8D34A25DAD018AB = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TabetaiRecipeTests;
+			sourceTree = "<group>";
+		};
+		23B3D293599A97275A6C73BE = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TabetaiRecipeUITests;
+			sourceTree = "<group>";
+		};
+		959E4169843F17D1A93BE714 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = TabetaiRecipeUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		63A9F0EA7BB98050796B649E = {
+			isa = PBXGroup;
+			children = (
+				DAAF07F2C213A5334477B249,
+				0600C3F4B8D34A25DAD018AB,
+				23B3D293599A97275A6C73BE,
+				86024CAD1E83101D97359D73,
+			);
+			sourceTree = "<group>";
+		};
+		86024CAD1E83101D97359D73 = {
+			isa = PBXGroup;
+			children = (
+				84846C24EF590306DAD8CE6D,
+				65067437CAC1DE47B2616C1A,
+				959E4169843F17D1A93BE714,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9A7F0584295A9F533965F1E8 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A812E736AAF25499C0934FEA = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CC1E28B696B9D68D88DF028 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBEFA47628E091642A8E7343 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03574544C434E2A7B8AAA4A6;
+			buildPhases = (
+				9A7F0584295A9F533965F1E8,
+				A812E736AAF25499C0934FEA,
+				6CC1E28B696B9D68D88DF028,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DAAF07F2C213A5334477B249,
+			);
+			name = TabetaiRecipe;
+			productName = TabetaiRecipe;
+			productReference = 84846C24EF590306DAD8CE6D;
+			productType = "com.apple.product-type.application";
+		};
+		80E6856582EE520F7AAE3E3A = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		326CCACD85B30285FBBF8415 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3DD9829E27D635554295150 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09285FE9136AA86FD6606773 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C4881401A467D9A540B75CE;
+			buildPhases = (
+				80E6856582EE520F7AAE3E3A,
+				326CCACD85B30285FBBF8415,
+				D3DD9829E27D635554295150,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0CCD7A9409FB5A60DB58B1E6,
+			);
+			fileSystemSynchronizedGroups = (
+				0600C3F4B8D34A25DAD018AB,
+			);
+			name = TabetaiRecipeTests;
+			productName = TabetaiRecipeTests;
+			productReference = 65067437CAC1DE47B2616C1A;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AB16BAE0EF35B8010173DAF7 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5530E9BEFC11F6FC9EC59060 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1BD47B36188F5C5090543532 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E7C6E859EB93E1C87B0BE98 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CBF8D4171CDF8A778EA9D190;
+			buildPhases = (
+				AB16BAE0EF35B8010173DAF7,
+				5530E9BEFC11F6FC9EC59060,
+				1BD47B36188F5C5090543532,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C2FAD51DBD2F6D448A514CF9,
+			);
+			fileSystemSynchronizedGroups = (
+				23B3D293599A97275A6C73BE,
+			);
+			name = TabetaiRecipeUITests;
+			productName = TabetaiRecipeUITests;
+			productReference = 959E4169843F17D1A93BE714;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		0CCD7A9409FB5A60DB58B1E6 = {
+			isa = PBXTargetDependency;
+			target = CBEFA47628E091642A8E7343;
+			targetProxy = CF7EF813AEA18405A5707894;
+		};
+		C2FAD51DBD2F6D448A514CF9 = {
+			isa = PBXTargetDependency;
+			target = CBEFA47628E091642A8E7343;
+			targetProxy = 5CD1C78E3F1591D1451534EE;
+		};
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					09285FE9136AA86FD6606773 = {
+						TestTargetID = CBEFA47628E091642A8E7343;
+					};
+					6E7C6E859EB93E1C87B0BE98 = {
+						TestTargetID = CBEFA47628E091642A8E7343;
+					};
+				};
+			};
+			buildConfigurationList = 26D14F3C3EECB02F490E4889;
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ja,
+				Base,
+			);
+			mainGroup = 63A9F0EA7BB98050796B649E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 86024CAD1E83101D97359D73;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CBEFA47628E091642A8E7343,
+				09285FE9136AA86FD6606773,
+				6E7C6E859EB93E1C87B0BE98,
+			);
+		};
+		63EF67CA135F57F66862B791 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A10FFC779F8A0B0D4028D02B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		26D14F3C3EECB02F490E4889 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				63EF67CA135F57F66862B791,
+				A10FFC779F8A0B0D4028D02B,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5D121A20A5C233A2CEC1E00D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "食べたいレシピ";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tabetairecipe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		EFBE7F93216C04AE88204CF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "食べたいレシピ";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tabetairecipe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		03574544C434E2A7B8AAA4A6 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D121A20A5C233A2CEC1E00D,
+				EFBE7F93216C04AE88204CF6,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		341744F470333C779D2E1680 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tabetairecipe.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TabetaiRecipe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TabetaiRecipe";
+			};
+			name = Debug;
+		};
+		B775692C670DFF77794CAE3D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tabetairecipe.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TabetaiRecipe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TabetaiRecipe";
+			};
+			name = Release;
+		};
+		7C4881401A467D9A540B75CE = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				341744F470333C779D2E1680,
+				B775692C670DFF77794CAE3D,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E52D6EEE83987697EAE930C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tabetairecipe.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TabetaiRecipe;
+			};
+			name = Debug;
+		};
+		6B06E4BA48E6A557F08D6457 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tabetairecipe.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TabetaiRecipe;
+			};
+			name = Release;
+		};
+		CBF8D4171CDF8A778EA9D190 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E52D6EEE83987697EAE930C7,
+				6B06E4BA48E6A557F08D6457,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}

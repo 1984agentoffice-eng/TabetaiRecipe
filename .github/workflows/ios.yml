@@ -1,0 +1,46 @@
+name: iOS
+
+on:
+  push:
+    branches: [main]
+    paths: ["TabetaiRecipe*/**", ".github/workflows/ios.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test
+        run: |
+          set -o pipefail
+          xcodebuild -version
+          xcodebuild test -project TabetaiRecipe.xcodeproj -scheme TabetaiRecipe \
+            -destination 'platform=iOS Simulator,name=iPhone 17 Pro Max' \
+            -testLanguage ja -testRegion JP -parallel-testing-enabled NO \
+            -resultBundlePath result.xcresult CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log \
+            | grep -E "error:|warning:|Test Case|\*\* |Executed" || { tail -60 build.log; exit 1; }
+      - name: Release build
+        run: |
+          set -o pipefail
+          xcodebuild build -project TabetaiRecipe.xcodeproj -scheme TabetaiRecipe -configuration Release \
+            -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO 2>&1 | tee release.log | grep -E "error:|warning:|\*\* "
+      - name: Export screenshots
+        if: always()
+        run: xcrun xcresulttool export attachments --path result.xcresult --output-path screenshots || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result
+          path: |
+            screenshots
+            *.log
+          retention-days: 7
